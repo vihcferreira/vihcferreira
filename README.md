@@ -1,16 +1,14 @@
-## Hi there 👋
+## Olá! Sejam bem-vindos!👋
 
-<!--
-**vihcferreira/vihcferreira** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Sou Victor, um desenvolvedor de sistemas apaixonado por tecnologia.
+Com formação tecnóloga em Análise e Desenvolvimento de Sistemas, tenho experiência com tecnologias como Java e PHP. Estou constantemente buscando aprimorar minhas habilidades e explorar novas áreas, incluindo DevOps, Data Science e desenvolvimento mobile.
+Meu objetivo é criar soluções robustas e eficientes que resolvam problemas reais. Vamos nos conectar!
 
-Here are some ideas to get you started:
+- 🔭 Hoje trabalho com PHP e JavaScript
+- 📫 Entre em contato comigo em: https://www.linkedin.com/in/victor-hugo-ferreira-36b089278/
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<div style="display: inline_block"><br>
+  <img align="center" alt="VictorPHP" height="80" width="150" src="https://img.shields.io/badge/JavaScript-F7DF1E.svg?style=for-the-badge&logo=JavaScript&logoColor=black">
+  <img align="center" alt="VictorPHP" height="80" width="85" src="https://img.shields.io/badge/PHP-777BB4.svg?style=for-the-badge&logo=PHP&logoColor=white">
+</div>
+

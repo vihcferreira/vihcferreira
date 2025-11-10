@@ -12,3 +12,6 @@ Meu objetivo é criar soluções robustas e eficientes que resolvam problemas re
   <img align="center" alt="VictorPHP" height="80" width="85" src="https://img.shields.io/badge/PHP-777BB4.svg?style=for-the-badge&logo=PHP&logoColor=white">
 </div>
 
+[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=57BDDA&size=25&center=true&vStart=true&width=1000&lines=Hello,+welcome+to+my+repository,+I'm+Victor;I'm+a+programming+student!+👋+:%29)]([https://git.io/typing-svg](https://github.com/kono100))
+
+
